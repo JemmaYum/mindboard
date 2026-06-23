@@ -1,0 +1,17 @@
+<svg width="440" height="120" viewBox="0 0 440 120" xmlns="http://www.w3.org/2000/svg">
+  <rect x="8" y="28" width="52" height="52" rx="4" fill="#fff3a6" stroke="#e6d88a" stroke-width="0.5" transform="rotate(-6, 34, 54)"/>
+  <rect x="60" y="8" width="52" height="52" rx="4" fill="#cfe8ff" stroke="#b3cfe6" stroke-width="0.5" transform="rotate(3, 86, 34)"/>
+  <rect x="35" y="60" width="52" height="52" rx="4" fill="#ffd5df" stroke="#e6b8c4" stroke-width="0.5" transform="rotate(4, 61, 86)"/>
+  <line x1="46" y1="52" x2="68" y2="36" stroke="#c0c0c0" stroke-width="1" stroke-dasharray="3,3" opacity="0.6"/>
+  <line x1="40" y1="64" x2="56" y2="68" stroke="#c0c0c0" stroke-width="1" stroke-dasharray="3,3" opacity="0.6"/>
+  <line x1="86" y1="56" x2="78" y2="66" stroke="#c0c0c0" stroke-width="1" stroke-dasharray="3,3" opacity="0.6"/>
+  <circle cx="46" cy="52" r="2" fill="#c0c0c0" opacity="0.5"/>
+  <circle cx="68" cy="36" r="2" fill="#c0c0c0" opacity="0.5"/>
+  <circle cx="40" cy="64" r="2" fill="#c0c0c0" opacity="0.5"/>
+  <circle cx="56" cy="68" r="2" fill="#c0c0c0" opacity="0.5"/>
+  <circle cx="86" cy="56" r="2" fill="#c0c0c0" opacity="0.5"/>
+  <circle cx="78" cy="66" r="2" fill="#c0c0c0" opacity="0.5"/>
+  <text x="140" y="56" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600;fill:#2d2d2d;letter-spacing:-0.5px">Mind</text>
+  <text x="248" y="56" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:400;fill:#888888;letter-spacing:-0.5px">Board</text>
+  <text x="140" y="80" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:400;fill:#aaaaaa;letter-spacing:0.5px">a wall for your thoughts</text>
+</svg>
